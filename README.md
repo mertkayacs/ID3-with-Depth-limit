@@ -28,6 +28,10 @@
 
 ID3 with Depth Limit builds a decision tree on categorical data using entropy and information gain. When the tree reaches the depth you set, the node becomes a logistic regression classifier fitted on the rows that arrived there. The script scores the tree with k-fold cross validation and prints the accuracy next to a Naive Bayes classifier written in the same file. It was homework, committed between 6 and 8 July 2020.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/ID3-with-Depth-limit/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/ID3-with-Depth-limit" alt="Avatars of the people who contributed to ID3 with Depth Limit"></a>
+</p>
+
 ---
 
 ## Why ID3 with Depth Limit
